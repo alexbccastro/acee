@@ -1,0 +1,18 @@
+# PyCharm
+.idea/
+
+# cx_Freeze
+build/
+dist/
+*.exe
+
+# Python
+__pycache__/
+*.pyc
+
+# Packaging
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
